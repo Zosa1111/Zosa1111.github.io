@@ -122,6 +122,8 @@ Rather than just displaying finished projects, this portfolio represents my grow
 
 Feel free to explore my work and follow along as I continue learning, building, experimenting, and improving!
 
+<https://zosa1111.github.io/>
+
 
 
 
