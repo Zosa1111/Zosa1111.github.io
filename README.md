@@ -44,7 +44,7 @@ For this update, I added different art pieces inside each glitched panel to make
 
 <img width="749" height="373" alt="Screenshot 2026-09-28 180631" src="https://github.com/user-attachments/assets/68c0eb4f-305a-43ca-942b-3150cf8313b6" />
 
-##😊 **Smiley Face – Bouncing Ball Effect**
+## 😊 **Smiley Face – Bouncing Ball Effect**
 
 For this update, I experimented with adding moving circles to the original smiley face code to create a bouncing ball effect. I used movement and positioning to make the circles travel around the screen.
 
@@ -52,7 +52,7 @@ For this update, I experimented with adding moving circles to the original smile
 
 <img width="958" height="410" alt="Screenshot 2026-10-03 230451" src="https://github.com/user-attachments/assets/99f9650d-d21b-46b3-ba4d-4f45424636c1" />
 
-##😊 **Smiley Face – Bouncing Ball Effect (Updated)**
+##  😊 **Smiley Face – Bouncing Ball Effect (Updated)**
 
 For this update, I expanded the original bouncing ball project by adding more moving circles around the smiley face. I also experimented with different sizes, colors, and background elements to make the animation more interesting.
 
@@ -60,7 +60,7 @@ For this update, I expanded the original bouncing ball project by adding more mo
 
 <img width="329" height="323" alt="Screenshot 2026-10-18 210707" src="https://github.com/user-attachments/assets/42f66b8d-f610-415b-821f-083aeb57c302" />
 
-##🎲 Random Dice Roll
+## 🎲 Random Dice Roll
 
 For this project, I created a digital dice roller that generates a random number between 1 and 6. The goal was to simulate rolling a real dice using code.
 
@@ -68,7 +68,7 @@ For this project, I created a digital dice roller that generates a random number
 
 <img width="419" height="242" alt="Screenshot 2026-10-19 173923" src="https://github.com/user-attachments/assets/698c684a-066e-4bab-974d-737226cf0087" />
 
-##🏋️ Gym Plate Guessing Game
+## 🏋️ Gym Plate Guessing Game
 
 For this project, I created an interactive guessing game where players try to guess how many weight plates are on a bar. The program checks the player's answer against a randomly selected number and displays whether the guess was correct or incorrect.
 
@@ -78,7 +78,7 @@ For this project, I created an interactive guessing game where players try to gu
 
 <https://zosa1111.github.io/Random-Number-Generator-/>
 
-##💪 **Gym Trivia – Interactive Quiz**
+## 💪 **Gym Trivia – Interactive Quiz**
 
 For this project, I created a gym-themed trivia webpage featuring 15 questions about muscle anatomy, strength training, nutrition, and common gym terminology. Users can test their knowledge by reading each question and clicking on it to reveal the correct answer. I wanted to make it both educational and fun, especially for people who enjoy fitness and working out.
 
@@ -88,7 +88,7 @@ For this project, I created a gym-themed trivia webpage featuring 15 questions a
 
 <https://zosa1111.github.io/Gym-Trivia/>
 
-##🌡️ Temperature Forecast – Interactive Weather Dashboard
+## 🌡️ Temperature Forecast – Interactive Weather Dashboard
 
 For this project, I created an interactive weather forecast webpage that displays temperature information for different cities, including Chicago, New York, Los Angeles, Miami, and Dallas. Users can select a city from a dropdown menu and view its latest observed temperature along with an hourly forecast displayed using a bar chart. I also used different colors to represent temperature ranges, making the information easier to understand.
 
@@ -97,6 +97,30 @@ For this project, I created an interactive weather forecast webpage that display
 <img width="942" height="800" alt="Screenshot 2026-11-15 014425" src="https://github.com/user-attachments/assets/f406da64-9618-4c2b-aa9b-19c104dd5c78" />
 
 <https://zosa1111.github.io/Weather-Web/>
+
+## 🖥️ Semester 1 final project (website creation)
+
+**The Cost of Knowledge** is an interactive website designed to bring attention to the growing financial barriers surrounding higher education and the impact they have on students and their future opportunities. It explores how the rising costs of tuition, accommodation, textbooks, transportation, and everyday living expenses can make pursuing a college or university education increasingly difficult, even for students who have the academic ability, dedication, and ambition to succeed.
+
+Through research, real-world perspectives, and proposed solutions, the website examines how financial limitations can influence students' decisions, delay their academic journeys, or even force them to abandon their educational goals altogether. It also highlights potential ways to make higher education more accessible, including financial aid, scholarships, affordable learning resources, and other forms of educational support.
+
+The goal of this project is to encourage people to look beyond academic achievement and recognize the financial challenges that often determine who gets the opportunity to pursue higher education. Because access to knowledge should not be determined by how much someone can afford.
+
+<img width="1178" height="681" alt="Screenshot 2026-12-11 003907" src="https://github.com/user-attachments/assets/0de38007-a1e1-49ac-801d-e8059d090d04" />
+
+<https://zosa1111.github.io/REsearch-web/> 
+
+## Github Portfolio Creation 
+
+# Zosa's Portfolio
+
+This very portfolio played an integral role in my programming and coding journey. It became a space where I could put what I was learning into practice, experiment with new ideas, and gradually develop my skills in Software Design.
+
+Throughout the process, I used this portfolio to document my progress, showcase my projects, and learn from both my successes and mistakes. Every challenge, bug, and failed attempt became another opportunity to improve my understanding of coding and problem-solving.
+
+Rather than just displaying finished projects, this portfolio represents my growth as a developer. It reflects the time, effort, creativity, and persistence that go into learning something new.
+
+Feel free to explore my work and follow along as I continue learning, building, experimenting, and improving!
 
 
 
