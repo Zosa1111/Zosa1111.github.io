@@ -98,6 +98,15 @@ For this project, I created an interactive weather forecast webpage that display
 
 <https://zosa1111.github.io/Weather-Web/>
 
+## Zosa AI Image Detector 
+
+The Zosa AI Image Detector features a simple interface that allows users to upload images for AI detection. Once the model is successfully loaded, it displays the message "Model ready! Choose an image." This confirms that the system is initialized and ready to analyze an uploaded image. Users can select an image from their device or drag and drop one into the designated upload area. The interface focuses on keeping the process straightforward and accessible while demonstrating the functionality of an AI-powered image recognition system.
+
+<img width="296" height="275" alt="Screenshot 2026-12-14 160412" src="https://github.com/user-attachments/assets/438c3e6d-ddcc-430e-8ef5-193ed27060d3" />
+
+<https://zosa1111.github.io/AI-Pic-Detector/>
+
+
 ## 🖥️ Semester 1 final project (website creation)
 
 **The Cost of Knowledge** is an interactive website designed to bring attention to the growing financial barriers surrounding higher education and the impact they have on students and their future opportunities. It explores how the rising costs of tuition, accommodation, textbooks, transportation, and everyday living expenses can make pursuing a college or university education increasingly difficult, even for students who have the academic ability, dedication, and ambition to succeed.
